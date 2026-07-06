@@ -1,0 +1,38 @@
+{
+  "name": "saa-swahili",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency utility to parse, convert, manipulate, and format standard timezone dates into localized Swahili Time (Muda wa Kiswahili).",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "swahili",
+    "time",
+    "saa",
+    "kiswahili",
+    "muda",
+    "localization",
+    "i18n"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}

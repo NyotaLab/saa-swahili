@@ -1,5 +1,5 @@
 {
-  "name": "saa-swahili",
+  "name": "@nyotalab/saa-swahili",
   "version": "1.0.0",
   "description": "Lightweight, zero-dependency utility to parse, convert, manipulate, and format standard timezone dates into localized Swahili Time (Muda wa Kiswahili).",
   "main": "dist/index.js",
